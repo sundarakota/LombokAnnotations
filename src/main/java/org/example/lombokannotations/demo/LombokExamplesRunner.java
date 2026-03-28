@@ -48,6 +48,6 @@ public class LombokExamplesRunner implements CommandLineRunner {
         config.setRetryCount(3);
         config.setDryRun(true);
 
-        log.debug("Config updated with setters: {}", config);
+        log.info("Config updated with setters: {}", config);
     }
 }
