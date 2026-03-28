@@ -59,4 +59,5 @@ cd "/Users/sundarakota/IdeaProjects/LombokAnnotations"
 
 - Additional generated project help is in `HELP.md`.
 - If Lombok annotations are not recognized in your IDE, ensure Lombok plugin/annotation processing is enabled.
+- This is the line author added.
 
